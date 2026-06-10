@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cmentarze obsługiwane przez SP Groby: Warszawa, Śląsk i Zagłębie, Częstochowa i okolice. Pełna lista z adresami. Dojazd bezpłatny.">
+  <title>Cmentarze, na których pracujemy | SP Groby</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/cro.css">
+</head>
+<body>
+
+<div class="cem-page-bg" aria-hidden="true"></div>
+
+<script src="js/partials.js"></script>
+<script>document.write(SP_GROBY_HEADER);</script>
+
+<main class="cem-page">
+  <section style="padding-top: calc(var(--header-h) + 48px); padding-bottom: 80px;">
+    <div class="container">
+      <a href="index.html" class="cem-back">← Powrót na stronę główną</a>
+
+      <header class="cem-header">
+        <span class="section-label">Obszar działania</span>
+        <h1>Cmentarze, na których <em>pracujemy</em></h1>
+        <p style="max-width:640px;color:var(--text-muted);font-size:1.1rem;line-height:1.7">
+          Świadczymy usługi mycia, renowacji i pielęgnacji grobów w trzech głównych regionach Polski.
+          Wybierz region, aby zobaczyć pełną listę cmentarzy.
+        </p>
+      </header>
+
+      <div class="region-tabs" id="region-tabs" role="tablist"></div>
+
+      <div class="cem-layout">
+        <aside class="cem-sidebar">
+          <span class="section-label">Region · <span id="cem-region-label">Warszawa i okolice</span></span>
+          <h2>Cmentarze, na które jeździmy</h2>
+          <p>Kliknij w nazwę miasta, aby zobaczyć listę cmentarzy wraz z adresami. Świadczymy pełną obsługę: mycie, renowacja, pielęgnacja zieleni i dekoracja okolicznościowa.</p>
+          <div class="cem-free-badge" id="cem-free-badge">
+            <span>📍</span>
+            <span>Dojeżdżamy bezpłatnie</span>
+          </div>
+        </aside>
+
+        <div id="cem-content"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="container">
+      <h2>Nie widzisz swojego cmentarza?</h2>
+      <p style="opacity:0.85;margin-bottom:24px">Zadzwoń — obsługujemy setki cmentarzy w trzech regionach.</p>
+      <a href="tel:+48577614775" class="btn btn-gold btn-lg">📞 Zadzwoń: 577 614 775</a>
+    </div>
+  </section>
+</main>
+
+<script>document.write(SP_GROBY_FOOTER);</script>
+<script src="js/main.js"></script>
+<script src="js/cemeteries-data.js"></script>
+<script src="js/cmentarze.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

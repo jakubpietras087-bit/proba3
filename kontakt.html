@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kontakt SP Groby – zamów opiekę nad grobem w Warszawie. Tel. 577 614 775. Jesteśmy do dyspozycji całą dobę.">
+  <title>Kontakt | SP Groby Warszawa</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/cro.css">
+</head>
+<body>
+<script src="js/partials.js"></script>
+<script>document.write(SP_GROBY_HEADER);</script>
+
+<section class="page-hero">
+  <div class="container">
+    <h1>Kontakt</h1>
+    <p>Zadzwoń lub napisz — <strong>całą dobę jesteśmy do dyspozycji</strong>. Ustalimy zakres usługi i termin. Płatność po wykonanej usłudze.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="grid-2" style="gap:40px;align-items:start">
+      <div>
+        <div class="card" style="margin-bottom:24px;text-align:center;padding:36px">
+          <div style="font-size:2.5rem;margin-bottom:12px">📞</div>
+          <h3 style="color:var(--accent);margin-bottom:8px">Telefon — całą dobę</h3>
+          <a href="tel:+48577614775" style="font-size:1.5rem;font-weight:700;color:var(--accent)">+48 577 614 775</a>
+          <p style="color:var(--text-muted);margin-top:12px;font-size:0.9rem">Najszybszy sposób — zadzwoń teraz</p>
+          <a href="tel:+48577614775" class="btn btn-gold" style="margin-top:16px;width:100%">Zadzwoń teraz</a>
+        </div>
+        <div class="card" style="margin-bottom:24px;text-align:center;padding:36px">
+          <div style="font-size:2.5rem;margin-bottom:12px">✉️</div>
+          <h3 style="color:var(--accent);margin-bottom:8px">E-mail</h3>
+          <a href="mailto:spgrobysp@gmail.com" style="font-weight:600">spgrobysp@gmail.com</a>
+        </div>
+        <div class="card" style="text-align:center;padding:36px">
+          <div style="font-size:2.5rem;margin-bottom:12px">📍</div>
+          <h3 style="color:var(--accent);margin-bottom:8px">Obszar działania</h3>
+          <p style="color:var(--text-muted)">Warszawa i okolice<br>(do 30 km od miasta)</p>
+        </div>
+      </div>
+
+      <form class="form-section" data-form="kontakt">
+        <h3 style="color:var(--accent);margin-bottom:8px">Formularz zamówienia</h3>
+        <p style="color:var(--text-muted);font-size:0.9rem;margin-bottom:20px">Wypełnij formularz — oddzwonimy lub odpiszemy najszybciej jak to możliwe.</p>
+
+        <div class="form-row">
+          <div class="form-group form-field">
+            <label for="name">Imię i nazwisko *</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          <div class="form-group form-field">
+            <label for="phone">Telefon *</label>
+            <input type="tel" id="phone" name="phone" required placeholder="+48 ...">
+          </div>
+        </div>
+        <div class="form-group form-field">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email">
+        </div>
+        <div class="form-group form-field">
+          <label for="cemetery">Cmentarz *</label>
+          <input type="text" id="cemetery" name="cemetery" required placeholder="np. Cmentarz Bródnowski">
+        </div>
+        <div class="form-group form-field">
+          <label for="service">Rodzaj usługi *</label>
+          <select id="service" name="service" required>
+            <option value="">— Wybierz —</option>
+            <option value="jednorazowe">Jednorazowe mycie</option>
+            <option value="abonament">Usługa abonamentowa</option>
+            <option value="swiateczna">Oferta świąteczna</option>
+            <option value="inne">Inne / do ustalenia</option>
+          </select>
+        </div>
+        <div class="form-group form-field">
+          <label for="message">Dodatkowe informacje</label>
+          <textarea id="message" name="message" placeholder="Lokalizacja grobu, preferowany termin, specjalne życzenia..."></textarea>
+        </div>
+        <div class="form-group form-field">
+          <label class="checkbox-group">
+            <input type="checkbox" name="rodo" required>
+            <span>Wyrażam zgodę na przetwarzanie danych zgodnie z <a href="polityka-prywatnosci.html">Polityką prywatności</a>. *</span>
+          </label>
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg" style="width:100%">Wyślij zamówienie</button>
+        <div class="form-success"><strong>✓ Dziękujemy!</strong><br>Twoje zamówienie zostało wysłane. Skontaktujemy się wkrótce.<br><br>Lub zadzwoń od razu: <a href="tel:+48577614775">577 614 775</a></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<script>document.write(SP_GROBY_FOOTER);</script>
+<script src="js/main.js"></script>
+</body>
+</html>
